@@ -1,0 +1,970 @@
+/*==============================================================================
+  Udvash Academic & Admission Care — Homepage replica stylesheet
+  Design based on https://udvash.com/HomePage
+==============================================================================*/
+
+/* --------------------------------------------------------------
+   General
+--------------------------------------------------------------*/
+@font-face {
+    font-family: HindiShiliguriBold;
+    src: url(../fonts/Hind_Siliguri-Bold.ttf);
+}
+
+@font-face {
+    font-family: HindiShiliguriSemiBold;
+    src: url(../fonts/Hind_Siliguri_SemiBold-Regular.ttf);
+}
+
+@font-face {
+    font-family: HindiShiliguriRegular;
+    src: url(../fonts/Hind_Siliguri-Regular.ttf);
+}
+
+@font-face {
+    font-family: LatoRegular;
+    src: url(../fonts/Lato-Regular.ttf);
+}
+
+@font-face {
+    font-family: LatoBold;
+    src: url(../fonts/Lato-Bold.ttf);
+}
+
+@font-face {
+    font-family: BalooDa2;
+    src: url(../fonts/BalooDa2-Regular.ttf);
+}
+
+@font-face {
+    font-family: LatoHeavy;
+    src: url(../fonts/Lato-Heavy.ttf);
+}
+
+.container {
+    max-width: 1164px;
+}
+
+:root {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: #ffffff;
+    font-family: "HindiShiliguriRegular", "Hind Siliguri", "Open Sans", sans-serif;
+    color: #000;
+}
+
+section {
+    padding: 60px 0;
+    overflow: hidden;
+    position: relative;
+}
+
+a {
+    color: #772397;
+    text-decoration: none;
+}
+
+    a:hover {
+        color: #FF0000;
+        text-decoration: none;
+    }
+
+/* Button color */
+.btn {
+    border-radius: 26px;
+    color: #fff;
+    text-align: center;
+    padding: 8px 40px;
+    border: none;
+    line-height: 24px;
+    font-family: HindiShiliguriSemiBold;
+    font-size: 18px;
+    box-shadow: 0px 5px 15px -5px rgb(0 0 0 / 78%);
+    background: transparent linear-gradient(110deg, #EF512E 0%, #DE0655 100%) 0% 0% no-repeat padding-box;
+}
+
+    .btn:hover {
+        color: #fff;
+        background: transparent linear-gradient(249deg, #EF512E 0%, #DE0655 100%) 0% 0% no-repeat padding-box;
+    }
+
+.btn-primary {
+    background: transparent linear-gradient(111deg, #302C88 0%, #1B2132 100%) 0% 0% no-repeat padding-box;
+}
+
+    .btn-primary:hover {
+        background: transparent linear-gradient(249deg, #302C88 0%, #1B2132 100%) 0% 0% no-repeat padding-box;
+    }
+
+.btn-secondary {
+    background: transparent linear-gradient(111deg, #EB7900 0%, #FCB400 100%) 0% 0% no-repeat padding-box;
+}
+
+    .btn-secondary:hover {
+        background: transparent linear-gradient(249deg, #EB7900 0%, #FCB400 100%) 0% 0% no-repeat padding-box;
+    }
+
+.btn-details {
+    background: transparent linear-gradient(111deg, #0078FF 0%, #840DC9 100%) 0% 0% no-repeat padding-box;
+}
+
+    .btn-details:hover {
+        background: transparent linear-gradient(249deg, #0078FF 0%, #840DC9 100%) 0% 0% no-repeat padding-box;
+    }
+
+h1 {
+    font-family: "HindiShiliguriBold";
+}
+
+p {
+    font-family: "BalooDa2";
+}
+
+h2,
+h3,
+h4,
+h5,
+h6,
+a {
+    font-family: "HindiShiliguriRegular";
+}
+
+.row {
+    row-gap: 24px;
+}
+
+.d-middle {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.d-between-middle {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.head1 {
+    text-align: center;
+    font-weight: bold;
+    font-size: 55px;
+    font-family: HindiShiliguriBold;
+    margin-bottom: 50px;
+    border-bottom: 0.5px solid;
+    width: fit-content;
+}
+
+section::before,
+section::after {
+    content: "";
+    position: absolute;
+    background-repeat: no-repeat;
+    background-size: cover;
+    z-index: -1;
+}
+
+/* Back to top button */
+.back-to-top {
+    position: fixed;
+    visibility: hidden;
+    opacity: 0;
+    right: 15px;
+    bottom: 15px;
+    z-index: 99999;
+    background: #4154f1;
+    width: 40px;
+    height: 40px;
+    border-radius: 4px;
+    transition: all 0.4s;
+}
+
+    .back-to-top i {
+        font-size: 24px;
+        color: #fff;
+        line-height: 0;
+    }
+
+    .back-to-top:hover {
+        background: #6776f4;
+        color: #fff;
+    }
+
+    .back-to-top.active {
+        visibility: visible;
+        opacity: 1;
+    }
+
+/* --------------------------------------------------------------
+   Header
+--------------------------------------------------------------*/
+.header {
+    transition: all 0.5s;
+    z-index: 997;
+    padding: 8px 0;
+    background-color: #fff;
+    box-shadow: 0px 3px 6px #0000000D;
+}
+
+    .header .logo img {
+        max-height: 65px;
+        margin-right: 6px;
+    }
+
+    .header .joinNow {
+        margin-left: 20px;
+        display: block;
+        padding: 8px 40px;
+        font: normal normal bold 20px/24px LatoBold;
+        box-shadow: inset 0px -3px 6px #00000026;
+    }
+
+/* Navigation Menu */
+.navbar ul {
+    margin: 0;
+    padding: 0;
+    display: flex;
+    list-style: none;
+    align-items: center;
+}
+
+.navbar a {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px 0 10px 20px;
+    font: normal normal 600 18px HindiShiliguriSemiBold;
+    color: #3B3849;
+    white-space: nowrap;
+    transition: 0.3s;
+}
+
+    .navbar a:hover,
+    .navbar .active,
+    .navbar li:hover > a {
+        color: #000000;
+    }
+
+.navbar-mobile {
+    position: fixed !important;
+    overflow: hidden;
+    top: 80px;
+    right: 0;
+    left: 0;
+    bottom: 0;
+    transition: 0.5s;
+    padding-top: 0px;
+    padding-bottom: 0px;
+}
+
+#overlay {
+    position: absolute;
+    overflow: hidden;
+    width: 100%;
+    height: 100vh;
+    background: rgba(1, 22, 61, 0.9);
+    transition: 0.5s;
+    display: none;
+}
+
+.navbar-mobile ul {
+    display: block;
+    position: relative;
+    top: 0px;
+    right: 0px;
+    bottom: 0px;
+    left: -100%;
+    padding: 10px 0;
+    border-radius: 0px;
+    background-color: #fff;
+    overflow-y: auto;
+    transition: 0.8s;
+    width: 60%;
+}
+
+    .navbar-mobile ul ul {
+        width: 100%;
+        left: 0%;
+        padding: 0px;
+    }
+
+.navbar-mobile a {
+    padding: 10px 20px;
+    font-size: 18px;
+    color: #3B3849;
+}
+
+.navbar-mobile a:hover,
+.navbar-mobile .active,
+.navbar-mobile li:hover > a {
+    color: #000000;
+}
+
+#wrapper {
+    margin: 0px;
+    padding: 0px;
+    cursor: pointer;
+    display: none;
+    float: left;
+    margin-left: 0px;
+}
+
+header .circle {
+    width: 30px;
+    height: 30px;
+    position: relative;
+    margin-top: 0px;
+    margin-left: 10px;
+    margin-right: 0px;
+}
+
+header .line {
+    position: absolute;
+    height: 3px;
+    width: 100%;
+    background: #000;
+    border-radius: 8px;
+    transition: all cubic-bezier(0.26, 0.1, 0.27, 1.55) 0.35s;
+}
+
+header .top {
+    top: 18%;
+}
+
+header .middle {
+    top: 48%;
+}
+
+header .bottom {
+    top: 78%;
+}
+
+header .icon.close .top {
+    transform: rotate(45deg);
+    top: 48%;
+}
+
+header .icon.close .middle,
+.icon.close .bottom {
+    transform: rotate(-45deg);
+    top: 48%;
+}
+
+@media screen and (max-width: 991px) {
+    #wrapper {
+        display: block;
+        margin-left: 0px;
+        padding-left: 0px;
+    }
+
+    .navbar {
+        padding-top: 0px !important;
+        padding-bottom: 0px !important;
+    }
+
+        .navbar > ul {
+            display: none;
+        }
+
+    .header .joinNow {
+        margin-left: 0px;
+    }
+
+    #overlay {
+        display: block;
+    }
+}
+
+@media screen and (max-width: 460px) {
+    .header .circle {
+        width: 25px;
+        height: 25px;
+    }
+
+    .header .logo img {
+        width: 115px;
+    }
+
+    .header .joinNow {
+        padding: 5px 20px;
+        font-size: 16px;
+    }
+}
+
+/* --------------------------------------------------------------
+   Hero Section
+--------------------------------------------------------------*/
+.hero {
+    position: relative;
+    padding: 0px;
+    background-color: rgb(117, 116, 116);
+}
+
+    .hero h1 {
+        margin-bottom: 20px;
+        font-size: 60px;
+        color: #fff;
+        border-bottom: 2px solid #DB3B3E;
+    }
+
+    .hero h2 {
+        font-size: 45px;
+        color: #fff;
+        font-family: HindiShiliguriBold;
+    }
+
+    .hero p {
+        color: #fff;
+        margin: 15px 0 0 0;
+        font-size: 20px;
+        line-height: 30px;
+        font-weight: normal;
+    }
+
+    .hero .btn-get-started {
+        margin-top: 50px;
+        transition: 0.5s;
+        box-shadow: 0px 6px 6px rgba(0, 0, 0, 16%);
+        font-size: 18px;
+        font-family: HindiShiliguriSemiBold;
+        padding: 13px 30px;
+    }
+
+    .hero .scaleImg {
+        transform: scale(1.5);
+    }
+
+    .hero .carousel-item {
+        width: 100%;
+        min-height: 640px;
+        height: auto;
+    }
+
+        .hero .carousel-item .container {
+            position: absolute;
+            left: 50%;
+            top: 50%;
+            transform: translate(-50%, -50%);
+            padding: 20px;
+            margin: 0;
+        }
+
+    .hero .carousel-indicators {
+        margin-bottom: 1rem;
+    }
+
+        .hero .carousel-indicators [data-bs-target] {
+            width: 15px;
+            height: 15px;
+            border-bottom: 0px;
+            border-top: 0px;
+            border-radius: 50%;
+            background-color: #fff;
+            opacity: 1;
+            margin-left: 10px;
+            margin-right: 10px;
+        }
+
+            .hero .carousel-indicators [data-bs-target].active {
+                background-color: #F0532D;
+                opacity: 1;
+            }
+
+@media (max-width: 1140px) {
+    .hero .carousel-item {
+        min-height: 620px;
+    }
+
+    .hero h1 {
+        font-size: 50px;
+    }
+
+    .hero h2 {
+        font-size: 35px;
+    }
+}
+
+@media (max-width: 768px) {
+    .hero {
+        text-align: center;
+        padding-top: 0px;
+        padding-bottom: 0px;
+    }
+
+        .hero .carousel-item .container {
+            padding: 10px;
+        }
+
+        .hero h1 {
+            font-size: 37px;
+            line-height: 45px;
+        }
+
+        .hero p {
+            font-size: 14px;
+            margin-top: 0px;
+        }
+
+        .hero h2 {
+            font-size: 28px;
+        }
+
+        .hero .btn-get-started {
+            margin-top: 10px;
+        }
+
+        .hero .carousel-indicators [data-bs-target] {
+            width: 11px;
+            height: 11px;
+            margin-left: 8px;
+            margin-right: 8px;
+        }
+}
+
+/* --------------------------------------------------------------
+   Course (Program) Section
+--------------------------------------------------------------*/
+.course-home-section {
+    position: relative;
+    margin-bottom: 0px;
+    z-index: 1;
+    background: #E1DBFF;
+}
+
+    .course-home-section .row {
+        row-gap: 30px;
+    }
+
+    .course-home-section::before {
+        background-image: url(https://udvash.com/media/Images/UDVASH/Common/courseBefore.png);
+        left: 0;
+        top: 0;
+        width: 1000px;
+        height: 480px;
+    }
+
+    .course-home-section::after {
+        background-image: url(https://udvash.com/media/Images/UDVASH/Common/courseafter.png);
+        right: 0;
+        bottom: 0;
+        width: 1000px;
+        height: 480px;
+    }
+
+    .course-home-section h1 {
+        color: #0F0254;
+        border-color: #0f025482;
+    }
+
+    .course-home-section .options {
+        position: relative;
+        margin-bottom: 30px;
+    }
+
+        .course-home-section .options .form-select {
+            border-radius: 26px;
+            font-size: 20px;
+            font-family: 'HindiShiliguriSemiBold';
+        }
+
+    .course-home-section .card .card-header,
+    .course-home-section .card .card-header img {
+        border-top-left-radius: 20px;
+        border-top-right-radius: 20px;
+        box-shadow: -5px 5px 19px rgb(22,22,22, 16%) !important;
+    }
+
+        .course-home-section .card .card-header img {
+            width: 100%;
+            min-height: 190px;
+        }
+
+    .course-home-section .card {
+        position: relative;
+        border-radius: 20px;
+        background: #fff;
+        min-width: -webkit-fill-available;
+        min-width: -moz-available;
+    }
+
+        .course-home-section .card.shadow {
+            box-shadow: -5px 5px 19px rgb(22,22,22, 16%) !important;
+        }
+
+        .course-home-section .card .card-body {
+            margin-bottom: 50px;
+        }
+
+            .course-home-section .card .card-body h3 a,
+            .course-home-section .card .card-body h3 span {
+                color: #000000;
+                font-size: 22px;
+                font-family: "HindiShiliguriBold";
+                display: -webkit-box;
+                overflow: hidden;
+                text-overflow: ellipsis;
+                -webkit-line-clamp: 2;
+                -webkit-box-orient: vertical;
+                min-height: 52px;
+                line-height: initial;
+            }
+
+            .course-home-section .card .card-body h3 a::after {
+                position: absolute;
+                top: 0;
+                left: 0;
+                right: 0;
+                bottom: 0;
+                content: ' ';
+            }
+
+        .course-home-section .card:hover .card-body h3 {
+            color: #1e059b;
+        }
+
+        .course-home-section .card .card-body ul {
+            padding-left: 25px;
+            font-family: "BalooDa2";
+            font-size: 17px;
+            color: #4A4A4A;
+        }
+
+        .course-home-section .card .card-footer {
+            background: #fff;
+            border-bottom-left-radius: 20px;
+            border-bottom-right-radius: 20px;
+            position: absolute;
+            bottom: 0;
+            left: 50%;
+            transform: translate(-50%, 0%);
+            width: 100%;
+        }
+
+            .course-home-section .card .card-footer .btn-enroll {
+                font-family: "LatoRegular";
+                font-size: 16px;
+                padding: 9.5px 15px;
+                width: 50%;
+                margin-left: 10px;
+            }
+
+            .course-home-section .card .card-footer .btn-details {
+                margin-right: 10px;
+                margin-left: 0px;
+            }
+
+        .course-home-section .card .card-body ul li::marker {
+            font-size: 23px !important;
+        }
+
+    .course-home-section .load-more {
+        position: relative;
+        min-width: 100%;
+        margin-top: -220px;
+        margin-bottom: -60px;
+        padding-bottom: 60px;
+        background: #E1DBFF;
+        box-shadow: 0px -17px 65px 100px rgb(225 219 255);
+    }
+
+    .course-home-section .btn-more {
+        color: #fff;
+        font-family: "HindiShiliguriSemiBold";
+        font-size: 18px;
+        padding: 10px 30px;
+    }
+
+        .course-home-section .btn-more .bi-chevron-down {
+            padding-left: 10px;
+        }
+
+    .course-home-section .course {
+        display: none;
+        padding: 0px 15px;
+    }
+
+@media screen and (max-width: 1100px) {
+    .course-home-section .card .card-footer .btn-enroll {
+        padding: 9.5px 15px;
+    }
+
+    .course-home-section .options {
+        margin-bottom: 50px;
+    }
+}
+
+@media screen and (max-width: 767px) {
+    .course-home-section::before {
+        width: 250px;
+        height: 200px;
+    }
+
+    .course-home-section::after {
+        z-index: -1;
+    }
+
+    .course-home-section h1 {
+        font-size: 30px;
+    }
+
+    .course-home-section .card .card-footer .btn-enroll {
+        padding: 9.5px 10px;
+        font-size: 15px;
+    }
+}
+
+@media screen and (max-width: 460px) {
+    .course-home-section .options {
+        margin-bottom: 30px;
+    }
+}
+
+/* --------------------------------------------------------------
+   Service Section
+--------------------------------------------------------------*/
+.service-section {
+    position: relative;
+    z-index: 1;
+    background-color: #F5FDFF;
+}
+
+    .service-section::before {
+        background-image: url(https://udvash.com/Themes/NewUdvashUnmeshTheme/img/udvash/serviceBefore.png);
+        left: 0;
+        top: 0;
+        width: 1000px;
+        height: 480px;
+    }
+
+    .service-section::after {
+        background-image: url(https://udvash.com/Themes/NewUdvashUnmeshTheme/img/udvash/serviceAfter.png);
+        right: 0;
+        bottom: 0;
+        width: 700px;
+        height: 400px;
+    }
+
+    .service-section h1 {
+        color: #6ABE45;
+        border-color: #69be4542;
+        z-index: 1;
+    }
+
+    .service-section img {
+        width: 115px;
+        height: 110px;
+    }
+
+    .service-section p {
+        color: #333333;
+        font-size: 24px;
+        padding-top: 20px;
+        font-family: HindiShiliguriRegular;
+    }
+
+    .service-section a::after {
+        position: absolute;
+        content: '';
+        top: 0;
+        bottom: 0;
+        left: 0;
+        right: 0;
+        transition: 0.5s;
+    }
+
+    .service-section a:hover::after {
+        border-radius: 10px;
+        box-shadow: 0 .5rem 1rem rgba(0,0,0,.15);
+        transition: 0.5s;
+    }
+
+    @media screen and (max-width: 420px) {
+        .service-section::before {
+            width: 250px;
+            height: 200px;
+        }
+
+        .service-section::after {
+            width: 300px;
+            height: 200px;
+        }
+
+        .service-section h1 {
+            font-size: 35px;
+        }
+
+        .service-section img {
+            width: 74px;
+            height: 72px;
+        }
+
+        .service-section p {
+            font-size: 16px;
+        }
+    }
+
+/* --------------------------------------------------------------
+   Easy Written (Countrywide) Section
+--------------------------------------------------------------*/
+.easy-written-section {
+    background-repeat: no-repeat;
+    background-size: cover;
+    position: relative;
+    background-color: #ecf7e7;
+    background-image: url(https://udvash.com/Themes/NewUdvashUnmeshTheme/img/udvash/easyBg.png);
+}
+
+    .easy-written-section p {
+        color: #2B2B2B;
+        font-size: 18px;
+        font-family: HindiShiliguriRegular;
+        text-align: justify;
+    }
+
+    .easy-written-section h2 {
+        color: #6ABE45;
+        font-size: 45px;
+        font-family: HindiShiliguriBold;
+    }
+
+    .easy-written-section h1 {
+        color: #6ABE45;
+        font-size: 55px;
+    }
+
+@media screen and (max-width: 768px) {
+    .easy-written-section h1 {
+        font-size: 25px;
+        text-align: center;
+    }
+
+    .easy-written-section h2 {
+        font-size: 20px;
+        text-align: center;
+    }
+
+    .easy-written-section p {
+        font-size: 14px;
+    }
+}
+
+/* --------------------------------------------------------------
+   Hasel Free (Preparation never stops) Section
+--------------------------------------------------------------*/
+.hasel-free-section {
+    position: relative;
+    background-color: #FAEFFF;
+}
+
+    .hasel-free-section h2 {
+        color: #F0532D;
+        font-size: 45px;
+        font-family: HindiShiliguriBold;
+    }
+
+    .hasel-free-section h1 {
+        color: #995699;
+        font-size: 55px;
+    }
+
+    .hasel-free-section p {
+        color: #2B2B2B;
+        font-size: 18px;
+        font-family: HindiShiliguriRegular;
+        text-align: justify;
+    }
+
+        .hasel-free-section p a {
+            color: #772397;
+        }
+
+@media screen and (max-width: 768px) {
+    .hasel-free-section h1 {
+        font-size: 25px;
+        text-align: center;
+    }
+
+    .hasel-free-section h2 {
+        font-size: 20px;
+        text-align: center;
+    }
+
+    .hasel-free-section p {
+        font-size: 14px;
+    }
+}
+
+/* --------------------------------------------------------------
+   Footer
+--------------------------------------------------------------*/
+.footer-section {
+    padding: 50px 0px 0px;
+    background-color: #532356;
+}
+
+    .footer-section ul {
+        list-style: none;
+        padding-left: 0px;
+    }
+
+    .footer-section h4 {
+        color: #fff;
+        font-weight: 600;
+    }
+
+    .footer-section ul li a {
+        color: #fff;
+        line-height: 35px;
+        font-size: 14px;
+        font-family: HindiShiliguriRegular;
+    }
+
+        .footer-section ul li a:hover {
+            color: #89affa;
+        }
+
+    .footer-section p {
+        font-size: 14px;
+        font-family: HindiShiliguriRegular;
+        color: #fff;
+    }
+
+        .footer-section p a {
+            color: #fff;
+        }
+
+        .footer-section p a:hover {
+            color: #89affa;
+        }
+
+    .footer-section .media a {
+        padding-right: 12px;
+    }
+
+footer {
+    padding: 10px 0px;
+    background-color: #532356;
+}
+
+    footer hr {
+        color: #ffffff;
+    }
+
+    footer p,
+    footer a {
+        font-size: 14px;
+        color: #fff;
+        font-family: HindiShiliguriRegular;
+    }
+
+@media screen and (max-width: 768px) {
+    section {
+        padding: 30px 0;
+    }
+
+    .head1 {
+        margin-bottom: 30px;
+    }
+}
